@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "CheerV2",
+    "slug": "CheerV2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cheerv2",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.jxkrpn.CheerV2"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.jxkrpn.CheerV2",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/transparent.png",
+        "backgroundColor": "#000000"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/SGTLight.ttf",
+            "./assets/fonts/SGTReg.ttf",
+            "./assets/fonts/SGTMid.ttf",
+            "./assets/fonts/SGTsmBold.ttf",
+            "./assets/fonts/THSarabun.ttf",
+            "./assets/fonts/THSarabun_Bold.ttf"
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c68edac8-14a9-4489-9d99-25346a681f8a"
+      }
+    },
+    "jsEngine": "hermes",
+    "owner": "jxkrpn"
+  }
+}
